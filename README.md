@@ -12,7 +12,11 @@
 
 <p align="center">
   <a href="Marketing/markdown-logging-promo-16x9.mp4">
-    <img src="Marketing/markdown-logging-promo-16x9.mp4" alt="Markdown Logging Skill — Promo Video" width="800" />
+    <img src="Marketing/
+
+https://github.com/user-attachments/assets/5073ad66-5af8-49f6-9e88-dab5ea4252be
+
+" alt="Markdown Logging Skill — Promo Video" width="800" />
   </a>
   <br />
   <sub><a href="Marketing/markdown-logging-promo-16x9.mp4">Watch the full 1080p 60fps promo video with sound</a></sub>
