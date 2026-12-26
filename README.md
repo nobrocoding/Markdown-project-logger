@@ -13,7 +13,11 @@
 <p align="center">
   <video src="Marketing/markdown-logging-promo-16x9.mp4" controls width="800"></video>
   <br />
-  <sub><a href="Marketing/markdown-logging-promo-16x9.mp4">Watch the full 1080p 60fps promo video with sound</a></sub>
+  
+
+https://github.com/user-attachments/assets/a1bcf9c1-9144-497c-a6bf-8be8da49cffc
+
+
 </p>
 
 `markdown-project-logger` is a **single-file AI agent skill** ([`SKILL.md`](SKILL.md)) with zero runtime dependencies. Drop it into your local AI IDE once, answer a quick one-time project setup checklist, and every agent keeps its own structured, searchable Markdown trail inside its dedicated project subfolder.
